@@ -1,0 +1,123 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'android';
+    src: url(fontes/idroid.otf);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+}
+
+header {
+    background-image: linear-gradient(to bottom, #0E7833, #073818);
+    color: white;
+    padding: 20px;
+}
+
+header > h1, p {
+    padding: 10px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 5px;
+    padding: 10px;
+}
+
+nav > a {
+    text-decoration: none;
+    color: #16b84f5e;
+    font-weight: bold;
+    padding: 1px;
+    margin: 5px;
+}
+
+nav > a:hover {
+    color: #16B84F;
+}
+
+main {
+    background-color: white;
+    max-width: 65rem;
+    padding: 20px;
+    margin: auto;
+}
+
+section > h1 {
+    font-family: android;
+    color: #0E7833;
+    padding: 10px;
+}
+
+
+article > p {
+    text-indent: 30px;
+    text-align: left;
+    display: flex;
+}
+
+article > h2 {
+    background-image: linear-gradient(to right, #1ef76a96, #1ef76a00);
+    font-family: android;
+    color: #0E7833;
+    margin: 5px;
+    padding: 2px;
+}
+
+picture > img {
+    width: 100%;
+}
+
+img {
+    display: flex;
+    margin: auto;
+}
+
+#videoAndroid {
+    display: flex;
+    min-width: 850;
+    background-color: #073818;
+}
+
+.androidVideo {
+    padding: 20px;
+    margin: auto;
+}
+
+#extra {
+    background-color: #1ef76a93;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+section > h3 {
+    background-color: #073818;
+    color: white;
+    border-radius: 10px 10px 0px 0px;
+    padding: 10px;
+}
+
+#extraLista {
+    padding: 10px;
+}
+
+article > ul {
+    display: inline-block;
+    list-style: none;
+    margin: 10px;
+    padding: 10px;
+}
+
+footer {
+    background-color: #073818;
+    color: white;
+    margin-top: 20px;
+    padding: 5px;
+}
