@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 500px;
+            text-align: center;
+            position: relative;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        thead, tfoot {
+            background-color: lightgray;
+        }
+
+        thead > tr > th {
+            position: sticky;
+            top: 0;
+            background-color: lightgray;
+        }
+
+        caption {
+            font-size: 1.5rem;
+            font-weight: bold;
+            padding: 10px;
+            background-color: lightgrey;
+        }
+
+        tbody > tr:nth-child(2n) {
+            background-color: lightgrey;
+        }
+    </style>
+</head>
+<body>
+    <h1>Uso de tabelas grandes</h1>
+    <table>
+        <caption>População das Unidades Federativas</caption>
+        <thead>
+            <tr>
+                <th scope="col">Estado</th>
+                <th scope="col">População</th>
+            </tr>
+        </thead>
+    
+        <tbody>
+            <tr>
+                <td>Índia</td>
+                <td>1 417 492 000</td>
+            </tr>
+            <tr>
+                <td>China</td>
+                <td>1 407 934 000</td>
+            </tr>
+            <tr>
+                <td>Estados Unidos</td>
+                <td>342 181 000</td>
+            </tr>
+            <tr>
+                <td>Indonésia</td>
+                <td>285 783 000</td>
+            </tr>
+            <tr>
+                <td>Paquistão</td>
+                <td>256 204 000</td>
+            </tr>
+            <tr>
+                <td>Nigéria</td>
+                <td>236 213 000</td>
+            </tr>
+            <tr>
+                <td>Brasil</td>
+                <td>214 244 000</td>
+            </tr>
+            <tr>
+                <td>Bangladesh</td>
+                <td>177 567 000</td>
+            </tr>
+            <tr>
+                <td>Rússia</td>
+                <td>146 022 000</td>
+            </tr>
+            <tr>
+                <td>México</td>
+                <td>131 013 000</td>
+            </tr>
+            <tr>
+                <td>Etiópia</td>
+                <td>125 092 825</td>
+            </tr>
+            <tr>
+                <td>Japão</td>
+                <td>124 127 899</td>
+            </tr>
+            <tr>
+                <td>Filipinas</td>
+                <td>109 581 078</td>
+            </tr>
+            <tr>
+                <td>República Democrática do Congo</td>
+                <td>105.823.799</td>
+            </tr>
+            <tr>
+                <td>Egito</td>
+                <td>102.334.404</td>
+            </tr>
+            <tr>
+                <td>Vietname</td>
+                <td>97.338.579</td>
+            </tr>
+            <tr>
+                <td>Turquia</td>
+                <td>84 339 067</td>
+            </tr>
+            <tr>
+                <td>Irã</td>
+                <td>83.992.949</td>
+            </tr>
+            <tr>
+                <td>Alemanha</td>
+                <td>83.783.942</td>
+            </tr>
+            <tr>
+                <td>Tailândia</td>
+                <td>69.799.978</td>
+            </tr>
+            <tr>
+                <td>Reino Unido</td>
+                <td>69.505.718</td>
+            </tr>
+            <tr>
+                <td>França</td>
+                <td>65.273.511</td>
+            </tr>
+            <tr>
+                <td>Itália</td>
+                <td>60.461.826</td>
+            </tr>
+            <tr>
+                <td>Tanzânia</td>
+                <td>59.734.218</td>
+            </tr>
+            <tr>
+                <td>África do Sul</td>
+                <td>59.308.690</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row">Total de Habitantes</th>
+                <td>5.951.477.488</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
