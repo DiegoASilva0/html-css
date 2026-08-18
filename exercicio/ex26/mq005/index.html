@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/media-query.css">
+    <title>Document</title>
+</head>
+<body onresize="modouTamanho()">
+    <header>
+        <h1>Meu Site</h1>
+        <i  id="burguer" class="material-icons" onclick="clickmenu()">menu</i>
+        <menu id="itens">
+            <ul>
+                <li><a href="#">Opção 1</a></li>
+                <li><a href="#">Opção 2</a></li>
+                <li><a href="#">Opção 3</a></li>
+                <li><a href="#">Opção 4</a></li>
+                <li><a href="#">Opção 5</a></li>
+            </ul>
+        </menu>
+    </header>
+    <main>
+        <article>
+            <h2>Testando Media Queries</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Expedita doloribus explicabo fugit assumenda porro officia cumque adipisci voluptatibus suscipit! Necessitatibus aliquid, iure iusto ex quae cumque reiciendis dolor atque harum. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint ducimus minus maiores consequuntur repellendus saepe magni sit minima consectetur, sapiente, temporibus, aliquam officia labore fugit tenetur quod corrupti quam? Molestiae.</p>
+
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur reprehenderit assumenda dignissimos, dolorem earum architecto, repudiandae itaque, quasi ut ipsa culpa voluptatem sapiente laboriosam deserunt? Sunt est quae omnis voluptatibus? Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis consequuntur molestiae, labore incidunt mollitia iusto, ab non quos aperiam cum eum nesciunt similique atque enim minima vel repudiandae dolorem aliquid.</p>
+
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aut maiores autem nisi impedit modi eos laborum optio aliquam aliquid asperiores dolorem praesentium, nobis quidem porro sed magni ex atque voluptas? Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur omnis iusto laborum voluptatibus hic temporibus ut veniam, nesciunt eligendi tempora rerum vero quae necessitatibus dolorum doloribus ullam est fugit. Sint!</p>
+        </article>
+    </main>
+
+    <script>
+
+        function clickmenu(){
+            let menuAbrir = document.getElementById('itens')
+           
+            if(menuAbrir.style.display == 'block'){
+                menuAbrir.style.display = 'none'
+            } else {
+                menuAbrir.style.display = 'block'
+            }
+        }
+
+        function modouTamanho() {
+            let fecharGeral = document.getElementById('itens')
+            if(window.innerWidth >= 768){
+                fecharGeral.style.display = 'block';
+            } else {
+                fecharGeral.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
